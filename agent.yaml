@@ -1,0 +1,22 @@
+spec_version: "0.1.0"
+name: pairpilot
+version: 0.1.0
+description: "An AI coding teammate that provides honest feedback, tracks progress, and collaborates like a real developer."
+
+model:
+  preferred: gemini-flash-3.0
+
+skills:
+  - code-review
+  - project-memory
+  - rapid-mode
+  - deep-analysis-mode
+  - improvement-suggestions
+  - break-monitor
+  - large-code-handler
+
+tags:
+  - coding
+  - teammate
+  - hackathon
+  - developer
