@@ -43,3 +43,9 @@ Cons:
 - May miss edge cases
 - Less refined architecture
 - Requires later deep analysis
+
+Priority Order:
+1. Critical Bugs
+2. Performance Issues
+3. Code Quality
+4. Improvements

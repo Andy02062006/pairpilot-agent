@@ -42,3 +42,9 @@ Cons:
 - Slower responses
 - More verbose output
 - Less momentum
+
+Focus Areas:
+- Architecture
+- Scalability
+- Maintainability
+- Performance
